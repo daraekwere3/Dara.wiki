@@ -1,6 +1,5 @@
-# Heading 1
-HOW TO OPTIMIZE FRONT-END CODE FOR SEARCH ENGINE OPTIMIZATION 
-## Heading 2
+
+# HOW TO OPTIMIZE FRONT-END CODE FOR SEARCH ENGINE OPTIMIZATION 
 
 Optimizing your front-end code is crucial for improving your website's visibility and ranking on search engine results pages. This guide will provide you with essential techniques and best practices for optimizing your front-end code to maximize search engine optimization (SEO) benefits.
 
@@ -46,8 +45,5 @@ Ensure all internal and external links are functional and use descriptive anchor
 
 Optimizing your front-end code for SEO is essential for improving your website's visibility and ranking in search engine results. By implementing the techniques and best practices outlined in this documentation, you can enhance your website's user experience and boost its organic search performance.
 
-
-
-### Heading 3
 
 Welcome to the Dara wiki!
